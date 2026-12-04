@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+pandas
+torch
+safetensors
+huggingface_hub
+powerlaw

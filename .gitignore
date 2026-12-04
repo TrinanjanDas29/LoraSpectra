@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets: never commit keys or tokens (e.g. Hugging Face token)
+.env
+*.env
+secrets/
+*.pem
+*.key
+
+# Adapters, caches and outputs are large; keep them local
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npz
+*.parquet
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
